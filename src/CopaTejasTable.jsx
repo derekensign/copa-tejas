@@ -38,7 +38,6 @@ export default function CopaTejasTable() {
     const initializeData = async () => {
       setIsLoading(true);
       const data = await fetchCopaTejasTable();
-      data.sort((a, b) => b.PointsPerGame - a.PointsPerGame);
       setRows(data);
       setIsLoading(false);
     };
